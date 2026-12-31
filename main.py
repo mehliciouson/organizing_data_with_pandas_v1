@@ -6,7 +6,7 @@ import requests
 # The URL and keys needed
 response = requests.get(
   'https://api.restcountries.com/countries/v5?limit=100',
-  headers={'Authorization': 'Bearer rc_live_65a16010072143a3b18878542efe4a1b'}
+  headers={'Authorization': 'Bearer rc_live_*API_KEY*'}
 )
 # Storing the data from the API so Pandas can work with it
 # Step 1: Saving the requested data so Pandas can work with it
